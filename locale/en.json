@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "skill manager",
+    "description": "Manage installed skills from the sidebar or Settings → skill manager. Browse each skill's name, description and invocation permissions; search and filter the list, view details, create new skills, and edit or delete user and project skills. Built-in skills are read-only."
+  }
+}

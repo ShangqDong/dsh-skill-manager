@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "skill manager",
+    "description": "在侧边栏或 设置 → skill manager 中管理已安装的 Skill。浏览每个 Skill 的名称、描述与调用权限，搜索筛选列表、查看详情、创建新 Skill，并编辑或删除用户级与项目级 Skill。内置 Skill 为只读。"
+  }
+}
